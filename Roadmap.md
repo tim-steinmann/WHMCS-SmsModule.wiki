@@ -1,0 +1,2 @@
+- new Gateway for smskaufen.de
+- - Security Feature (Admin can send Customer a Pin-Code to verify it's Data in Phonecalls or Chat)
